@@ -19,7 +19,7 @@ Sou estudante de **Engenharia de Software** e desenvolvedora em formação, com 
 
 Gosto de entender problemas, pensar em soluções e transformar ideias em aplicações que tenham utilidade no dia a dia. Por isso, desenvolvo projetos próprios desde a concepção e organização dos requisitos até a implementação, buscando evoluir em arquitetura, experiência do usuário, segurança e qualidade de código.
 
-Atualmente, estou aprofundando meus conhecimentos em desenvolvimento web enquanto construo produtos como o CalculaÊ!, o DevFolio e o Motelo.
+Atualmente, estou aprofundando meus conhecimentos em desenvolvimento web enquanto construo produtos como o Demot, o CalculaÊ!, o DevFolio e o Motelo.
 
 <details>
 <summary><strong>English version</strong></summary>
@@ -28,7 +28,7 @@ I am a **Software Engineering** student focused on **Full Stack Development**. M
 
 I enjoy understanding problems, exploring solutions, and turning ideas into applications that are useful in everyday life. I build personal projects from planning and requirements to implementation, continuously improving my skills in architecture, user experience, security, and code quality.
 
-I am currently strengthening my web development skills while building products such as CalculaÊ!, DevFolio, and Motelo.
+I am currently strengthening my web development skills while building products such as Demot, CalculaÊ!, DevFolio, and Motelo.
 
 </details>
 
@@ -67,6 +67,9 @@ I am currently strengthening my web development skills while building products s
   <img src="https://img.shields.io/badge/FastAPI-111118?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI">
   <img src="https://img.shields.io/badge/PostgreSQL-111118?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/Supabase-111118?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase">
+  <img src="https://img.shields.io/badge/Firebase-111118?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase">
+  <img src="https://img.shields.io/badge/Node.js-111118?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQLite-111118?style=flat-square&logo=sqlite&logoColor=74B9E7" alt="SQLite">
 </p>
 
 **Ambiente de desenvolvimento**
@@ -79,6 +82,19 @@ I am currently strengthening my web development skills while building products s
 ## `04` / Projetos autorais
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <div align="center">
+        <h3>Demot</h3>
+        <p><strong>Seu negócio em outra escala.</strong></p>
+        <a href="https://demot.com.br"><img src="assets/demot.png" width="100%" alt="Página inicial do Demot — sites, cardápios digitais, catálogos e aplicativos"></a>
+      </div>
+      <p>Plataforma full stack autoral com finalidade comercial, voltada à criação de sites, cardápios digitais, catálogos e aplicativos para empresas. O Demot combina uma vitrine de serviços com ferramentas internas de gestão de clientes, briefings, contratos digitais, precificação e acompanhamento financeiro.</p>
+      <p>O projeto reúne desenvolvimento de interfaces, lógica de negócio, autenticação administrativa, persistência de dados e publicação em ambiente de produção, com foco na experiência do usuário e na evolução do produto.</p>
+      <p><sub>JavaScript · HTML5 · CSS3 · Node.js · Firebase · SQLite</sub></p>
+      <p><a href="https://demot.com.br">Conhecer o Demot</a> · <sub>Projeto comercial · Código privado</sub></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <div align="center">
@@ -122,6 +138,13 @@ I am currently strengthening my web development skills while building products s
 
 <details>
 <summary><strong>Project descriptions — English</strong></summary>
+
+<h3>Demot</h3>
+<p><strong>Your business on a new scale.</strong></p>
+<p>An independent full-stack commercial platform focused on creating websites, digital menus, catalogs, and applications for businesses. Demot combines a public service showcase with internal tools for client management, project briefs, digital contracts, pricing, and financial tracking.</p>
+<p>The project brings together interface development, business logic, administrative authentication, data persistence, and production deployment, with a focus on user experience and continuous product improvement.</p>
+<p><sub>JavaScript · HTML5 · CSS3 · Node.js · Firebase · SQLite</sub></p>
+<p><a href="https://demot.com.br">Explore Demot</a> · <sub>Commercial project · Private source code</sub></p>
 
 <h3>CalculaÊ!</h3>
 <p><strong>Commission made simple.</strong></p>
