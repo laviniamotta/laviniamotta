@@ -89,8 +89,8 @@ I am currently strengthening my web development skills while building products s
         <p><strong>Seu negócio em outra escala.</strong></p>
         <a href="https://demot.com.br"><img src="assets/demot.png" width="100%" alt="Página inicial do Demot — sites, cardápios digitais, catálogos e aplicativos"></a>
       </div>
-      <p>Plataforma full stack autoral com finalidade comercial, voltada à criação de sites, cardápios digitais, catálogos e aplicativos para empresas. O Demot combina uma vitrine de serviços com ferramentas internas de gestão de clientes, briefings, contratos digitais, precificação e acompanhamento financeiro.</p>
-      <p>O projeto reúne desenvolvimento de interfaces, lógica de negócio, autenticação administrativa, persistência de dados e publicação em ambiente de produção, com foco na experiência do usuário e na evolução do produto.</p>
+      <p>Plataforma full stack autoral que une tecnologia, design e estratégia de negócio para transformar a presença digital de empresas, oferecendo sites, cardápios digitais, catálogos e aplicações personalizadas.</p>
+      <p>Idealizado e desenvolvido por mim, o Demot integra uma vitrine comercial a um sistema próprio de gestão de clientes, briefings, contratos digitais, precificação e controle financeiro, materializando meus conhecimentos em Engenharia de Software em um produto real com finalidade comercial.</p>
       <p><sub>JavaScript · HTML5 · CSS3 · Node.js · Firebase · SQLite</sub></p>
       <p><a href="https://demot.com.br">Conhecer o Demot</a> · <sub>Projeto comercial · Código privado</sub></p>
     </td>
@@ -141,8 +141,8 @@ I am currently strengthening my web development skills while building products s
 
 <h3>Demot</h3>
 <p><strong>Your business on a new scale.</strong></p>
-<p>An independent full-stack commercial platform focused on creating websites, digital menus, catalogs, and applications for businesses. Demot combines a public service showcase with internal tools for client management, project briefs, digital contracts, pricing, and financial tracking.</p>
-<p>The project brings together interface development, business logic, administrative authentication, data persistence, and production deployment, with a focus on user experience and continuous product improvement.</p>
+<p>An original full-stack platform combining technology, design, and business strategy to transform businesses' digital presence through websites, digital menus, catalogs, and custom applications.</p>
+<p>Conceived and developed by me, Demot integrates a commercial showcase with a custom system for client management, project briefs, digital contracts, pricing, and financial tracking, applying my Software Engineering knowledge to a real commercial product.</p>
 <p><sub>JavaScript · HTML5 · CSS3 · Node.js · Firebase · SQLite</sub></p>
 <p><a href="https://demot.com.br">Explore Demot</a> · <sub>Commercial project · Private source code</sub></p>
 
