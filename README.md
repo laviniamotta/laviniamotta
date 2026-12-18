@@ -123,15 +123,13 @@ I am currently strengthening my web development skills while building products s
     <td colspan="2" valign="top">
       <div align="center">
         <h3>Motelo</h3>
-        <p><strong>Sua loja sob controle.</strong></p>
-        <img src="assets/motelo.png" width="100%" alt="Seção de planos do Motelo com calculadora de quantidade de lojas">
+        <p><strong>Da venda ao fechamento.</strong></p>
+        <img src="assets/motelo.png" width="100%" alt="Ilustração da Motelo em um tablet no balcão de uma confeitaria">
       </div>
-      <p>Uma plataforma SaaS de gestão desenvolvida para pequenos varejistas, com foco inicial nos segmentos de moda, acessórios e cosméticos. O Motelo nasce com a proposta de centralizar a operação comercial em um único ambiente, reunindo recursos de gestão e controle para tornar a rotina da loja mais organizada, eficiente e acessível.</p>
-      <p>Uma das funcionalidades já desenvolvidas é a calculadora de planos, que permite simular a contratação de acordo com a quantidade de lojas. A proposta do produto também contempla diferentes níveis de acesso (superadmin, gestor, caixa e vendedor), gerenciamento de estabelecimentos e uma estrutura preparada para múltiplas lojas e filiais.</p>
-      <p>O projeto considera isolamento de dados entre estabelecimentos, segurança, requisitos da LGPD e uma estrutura comercial baseada em assinaturas, com período de teste e possibilidade de expansão conforme o crescimento do negócio.</p>
-      <p>Desenvolvido com frontend em React e TypeScript, backend em Python e FastAPI e persistência em PostgreSQL, o Motelo está sendo construído com foco em organização arquitetural, privacidade e evolução sustentável do produto.</p>
-      <p><sub>React · TypeScript · Python · FastAPI · PostgreSQL · SaaS · REST API</sub></p>
-      <p><sub>Produto em desenvolvimento · Projeto comercial privado</sub></p>
+      <p>Desenvolvi a Motelo a partir da minha experiência com confeitaria. A plataforma reúne vendas, estoque e caixa para restaurantes, confeitarias e operações de delivery. Uma encomenda, por exemplo, pode ser agendada com sinal, acompanhada pela produção e finalizada no caixa com o saldo restante.</p>
+      <p>Implementei cardápio digital, comandas por mesa, controle de margem e gestão de filiais. A API separa os dados de cada negócio e controla o que cada pessoa pode consultar ou alterar. Testei cenários como vendas simultâneas, estornos e bloqueio por vencimento.</p>
+      <p><sub>React · TypeScript · Python · FastAPI · PostgreSQL · Supabase · SQLite</sub></p>
+      <p><sub>Projeto comercial privado · Em validação para publicação</sub></p>
     </td>
   </tr>
 </table>
@@ -161,13 +159,11 @@ I am currently strengthening my web development skills while building products s
 <p><sub>Private repository · In development</sub></p>
 
 <h3>Motelo</h3>
-<p><strong>Your store, under control.</strong></p>
-<p>A SaaS management platform developed for small retailers, initially focused on the fashion, accessories, and cosmetics segments. Motelo is designed to centralize business operations in a single environment, bringing together management and control tools to make daily store operations more organized, efficient, and accessible.</p>
-<p>One of its implemented features is a plan calculator that allows users to simulate subscription options based on the number of stores. The product is also designed to support different access levels (superadmin, manager, cashier, and salesperson), business management, and multiple stores and branches.</p>
-<p>The project takes into account data isolation between businesses, security, LGPD requirements, and a subscription-based business model with a trial period and room for expansion as the business grows.</p>
-<p>Built with a React and TypeScript frontend, a Python and FastAPI backend, and PostgreSQL for data persistence, Motelo is being developed with a focus on architectural organization, privacy, and sustainable product evolution.</p>
-<p><sub>React · TypeScript · Python · FastAPI · PostgreSQL · SaaS · REST API</sub></p>
-<p><sub>Product in development · Private commercial project</sub></p>
+<p><strong>From the first sale to closing the register.</strong></p>
+<p>I built Motelo drawing on my experience running a pastry business. It brings sales, inventory and checkout together for restaurants, bakeries and delivery teams. Staff can schedule an order with a deposit, track preparation and collect the remaining balance at pickup.</p>
+<p>I implemented digital menus, table tabs, margin tracking and multi-location management. The API isolates each business’s data and enforces permissions by role. I tested concurrent sales, refunds and access restrictions for overdue subscriptions.</p>
+<p><sub>React · TypeScript · Python · FastAPI · PostgreSQL · Supabase · SQLite</sub></p>
+<p><sub>Private commercial project · Pre-release testing</sub></p>
 
 </details>
 
